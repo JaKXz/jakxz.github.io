@@ -87,6 +87,7 @@
 
     a {
       color: var(--ink);
+      --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
       text-underline-offset: 0.25em;
     }
   }
@@ -100,13 +101,12 @@
     border: 1px solid var(--border);
     background: var(--sheet);
     text-decoration: none;
-    transition:
-      color 120ms ease-out,
-      border-color 120ms ease-out;
+    --theme-interaction-duration: 120ms;
 
     &:hover,
     &:focus-visible {
       color: var(--accent);
+      --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
       border-color: var(--accent);
     }
   }

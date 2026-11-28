@@ -31,6 +31,7 @@
 <style>
   .nav-link {
     color: var(--ink);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     text-decoration-color: transparent;
     text-decoration-thickness: 0.13em;
     text-underline-offset: 0.32em;
@@ -40,6 +41,7 @@
   .nav-link:focus-visible,
   .nav-link.active {
     color: var(--accent);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     text-decoration-color: currentColor;
   }
 </style>

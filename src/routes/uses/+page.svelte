@@ -379,13 +379,13 @@
                 >
                   <button
                     type="button"
-                    class="landmark group rounded-1 inline-flex min-h-11 max-w-full cursor-pointer items-center gap-3 border border-transparent bg-[var(--sheet)] px-3 py-2 text-left font-mono text-sm text-[var(--ink)] transition-colors duration-160 hover:border-[var(--border-strong)] motion-reduce:transition-none lg:scroll-m-4"
+                    class="landmark group rounded-1 inline-flex min-h-11 max-w-full cursor-pointer items-center gap-3 border border-transparent bg-[var(--sheet)] px-3 py-2 text-left font-mono text-sm text-[var(--ink)] [--theme-interaction-duration:160ms] hover:border-[var(--border-strong)] motion-reduce:transition-none lg:scroll-m-4"
                     aria-pressed={selectedName === tool.name}
                     aria-controls="selected-tool-details inline-tool-details"
                     onclick={() => (selectedName = tool.name)}
                   >
                     <span
-                      class="landmark-marker pointer-events-none grid h-5 w-5 shrink-0 place-items-center rounded-full border border-current text-[var(--border-strong)] transition-colors duration-160 group-hover:text-[var(--accent)] group-focus-visible:text-[var(--accent)] motion-reduce:transition-none"
+                      class="landmark-marker pointer-events-none grid h-5 w-5 shrink-0 place-items-center rounded-full border border-current text-[var(--border-strong)] [--theme-interaction-duration:160ms] group-hover:text-[var(--accent)] group-focus-visible:text-[var(--accent)] motion-reduce:transition-none"
                       aria-hidden="true"
                     >
                       <span class="h-1.5 w-1.5 rounded-full bg-current"></span>
@@ -454,6 +454,7 @@
 
   .landmark[aria-pressed="true"] .landmark-marker {
     color: var(--accent);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     box-shadow: 0 0 0 0.2rem color-mix(in srgb, var(--accent) 16%, transparent);
   }
 </style>

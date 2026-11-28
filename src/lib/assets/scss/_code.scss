@@ -8,6 +8,7 @@ code {
 pre {
   overflow-x: auto;
   color: var(--ink);
+  --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   background: var(--sheet);
   padding: 1rem;
   font-size: 0.8rem;
@@ -21,6 +22,7 @@ pre {
 
 code {
   color: var(--ink);
+  --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   font-size: 0.8rem;
   padding: 0.125em 0.25em;
   background: var(--sheet-muted);
@@ -28,6 +30,7 @@ code {
 
 pre code {
   color: inherit;
+  --theme-color-duration: 0s;
   padding: 0;
   background: transparent;
   border: 0;

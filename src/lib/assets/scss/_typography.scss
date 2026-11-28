@@ -16,6 +16,7 @@
 :where(h1, h2, h3, h4, h5, h6) {
   margin: 3.75rem 0 1rem;
   color: var(--ink);
+  --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   font-family: var(--primaryFont);
   font-weight: 750;
   line-height: 1.08;
@@ -83,12 +84,14 @@ p {
 
 a {
   color: var(--link);
+  --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   text-decoration-thickness: 0.08em;
   text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
   text-underline-offset: 0.2em;
 
   &:hover {
     color: var(--accent);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     text-decoration-color: currentColor;
   }
 }
@@ -103,6 +106,7 @@ ul {
 
   ::marker {
     color: var(--accent);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   }
 }
 
@@ -117,6 +121,7 @@ strong {
 figcaption {
   padding: 0.55rem 0.75rem 0;
   color: var(--muted-ink);
+  --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   font-size: 0.75rem;
   line-height: 1.5;
   text-align: left;
@@ -124,6 +129,7 @@ figcaption {
 
 .name-heading {
   color: var(--ink);
+  --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   font-style: italic;
   font-variant: small-caps;
   font-weight: 750;

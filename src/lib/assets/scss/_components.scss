@@ -3,11 +3,8 @@
 .post-card {
   @apply rounded-1;
   box-shadow: 0.3rem 0.3rem 0 var(--border);
-  transition:
-    opacity 200ms ease-out,
-    transform 200ms ease-out,
-    box-shadow 200ms ease-out,
-    border-color 200ms ease-out;
+  --theme-interaction-duration: 200ms;
+  --interaction-transitions: opacity 200ms ease-out, transform 200ms ease-out;
 
   &:focus-within,
   &:hover {
@@ -28,6 +25,7 @@
 
 .post-card-title {
   color: var(--ink);
+  --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   text-decoration-color: transparent;
 
   &::after {
@@ -39,6 +37,7 @@
   &:hover,
   &:focus-visible {
     color: var(--accent);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     text-decoration-color: currentColor;
   }
 }

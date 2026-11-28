@@ -18,7 +18,7 @@
   {#each data.uniqueCategories as category (category.title)}
     <li class="m-0">
       <a
-        class="flex items-center justify-between gap-4 border border-[var(--border)] bg-[var(--sheet-muted)] p-4 text-[var(--ink)] no-underline transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+        class="flex items-center justify-between gap-4 border border-[var(--border)] bg-[var(--sheet-muted)] p-4 text-[var(--ink)] no-underline [--theme-interaction-duration:150ms] hover:border-[var(--accent)] hover:text-[var(--accent)]"
         href="/learning/category/{category.title}"
       >
         <strong>{category.title}</strong>

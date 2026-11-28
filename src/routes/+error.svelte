@@ -80,13 +80,13 @@
 
     <nav class="mt-8 flex flex-wrap gap-3" aria-label="Error recovery">
       <a
-        class="route-link font-800 inline-flex min-h-11 items-center justify-center border-2 border-[var(--ink)] bg-[var(--ink)] px-4 py-2 text-[0.9rem] text-[var(--sheet)] no-underline transition duration-200 hover:translate-y-[-0.1rem] hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] focus-visible:translate-y-[-0.1rem] focus-visible:border-[var(--accent)] focus-visible:bg-[var(--accent)] focus-visible:text-[var(--accent-contrast)]"
+        class="route-link font-800 inline-flex min-h-11 items-center justify-center border-2 border-[var(--ink)] bg-[var(--ink)] px-4 py-2 text-[0.9rem] text-[var(--sheet)] no-underline [--interaction-transitions:transform_200ms_cubic-bezier(0.4,0,0.2,1)] [--theme-interaction-duration:200ms] hover:translate-y-[-0.1rem] hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] focus-visible:translate-y-[-0.1rem] focus-visible:border-[var(--accent)] focus-visible:bg-[var(--accent)] focus-visible:text-[var(--accent-contrast)]"
         href="/"
       >
         Return home
       </a>
       <a
-        class="route-link font-800 inline-flex min-h-11 items-center justify-center border-2 border-[var(--border-strong)] bg-transparent px-4 py-2 text-[0.9rem] text-[var(--ink)] no-underline transition duration-200 hover:translate-y-[-0.1rem] hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] focus-visible:translate-y-[-0.1rem] focus-visible:border-[var(--accent)] focus-visible:bg-[var(--accent)] focus-visible:text-[var(--accent-contrast)]"
+        class="route-link font-800 inline-flex min-h-11 items-center justify-center border-2 border-[var(--border-strong)] bg-transparent px-4 py-2 text-[0.9rem] text-[var(--ink)] no-underline [--interaction-transitions:transform_200ms_cubic-bezier(0.4,0,0.2,1)] [--theme-interaction-duration:200ms] hover:translate-y-[-0.1rem] hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] focus-visible:translate-y-[-0.1rem] focus-visible:border-[var(--accent)] focus-visible:bg-[var(--accent)] focus-visible:text-[var(--accent-contrast)]"
         href="/learning"
       >
         Browse learning
@@ -108,7 +108,7 @@
       <span class="absolute inset-[37.5%] rounded-full border border-current opacity-35"></span>
       <span class="sweep absolute inset-0 z-[-1] rounded-full"></span>
       <span
-        class="signal absolute top-[var(--signal-y)] left-[var(--signal-x)] h-[0.7rem] w-[0.7rem] rounded-full bg-[var(--accent)] transition-[top,left] duration-220 ease-out motion-reduce:transition-none"
+        class="signal absolute top-[var(--signal-y)] left-[var(--signal-x)] h-[0.7rem] w-[0.7rem] rounded-full bg-[var(--accent)] [--interaction-transitions:top_220ms_ease-out,left_220ms_ease-out] motion-reduce:transition-none"
       ></span>
 
       {#if pingCount > 0}
@@ -152,11 +152,13 @@
   }
 
   .sweep {
+    --theme-sweep-accent: var(--accent);
+
     background: conic-gradient(
       from 250deg,
       transparent 0deg 310deg,
-      color-mix(in srgb, var(--accent) 32%, transparent) 355deg,
-      var(--accent) 360deg
+      color-mix(in srgb, var(--theme-sweep-accent) 32%, transparent) 355deg,
+      var(--theme-sweep-accent) 360deg
     );
     animation: radar-sweep 4s linear infinite;
   }

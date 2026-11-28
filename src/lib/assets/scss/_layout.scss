@@ -55,7 +55,7 @@ li {
       height: 1rem;
       top: 0.1rem;
       opacity: 0.2;
-      transition: opacity 120ms ease-out;
+      --interaction-transitions: opacity 120ms ease-out;
 
       @media (min-width: vars.$xsMin) {
         left: -1.5rem;

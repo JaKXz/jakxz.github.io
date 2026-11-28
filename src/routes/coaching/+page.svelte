@@ -90,7 +90,7 @@
     </p>
     <p>I am happy to provide a free 30-minute consultation to see if we are a good fit.</p>
     <a
-      class="font-800 rounded-1 mt-3 inline-flex min-h-11 items-center justify-center border-2 border-[var(--ink)] bg-[var(--ink)] px-4 py-2 text-[0.9rem] text-[var(--sheet)] no-underline transition duration-200 hover:translate-y-[-0.1rem] hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] focus-visible:translate-y-[-0.1rem] focus-visible:border-[var(--accent)] focus-visible:bg-[var(--accent)] focus-visible:text-[var(--accent-contrast)]"
+      class="font-800 rounded-1 mt-3 inline-flex min-h-11 items-center justify-center border-2 border-[var(--ink)] bg-[var(--ink)] px-4 py-2 text-[0.9rem] text-[var(--sheet)] no-underline [--interaction-transitions:transform_200ms_cubic-bezier(0.4,0,0.2,1)] [--theme-interaction-duration:200ms] hover:translate-y-[-0.1rem] hover:border-[var(--accent)] hover:bg-[var(--accent)] hover:text-[var(--accent-contrast)] focus-visible:translate-y-[-0.1rem] focus-visible:border-[var(--accent)] focus-visible:bg-[var(--accent)] focus-visible:text-[var(--accent-contrast)]"
       target="_blank"
       rel="nofollow noopener noreferrer"
       href="https://bsky.app/profile/jasonkurian.dev"

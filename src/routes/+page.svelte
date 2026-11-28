@@ -50,7 +50,7 @@
             height="1136"
             decoding="async"
             class="absolute inset-0 h-full w-full object-cover object-[50%_34%]"
-            transition:fade={{ duration: prefersReducedMotion ? 0 : 375 }}
+            transition:fade={{ duration: theme.transitionDuration }}
           />
         {:else}
           <img
@@ -60,7 +60,7 @@
             height="2000"
             decoding="async"
             class="absolute inset-0 h-full w-full object-cover object-center"
-            transition:fade={{ duration: prefersReducedMotion ? 0 : 375 }}
+            transition:fade={{ duration: theme.transitionDuration }}
           />
         {/if}
       </div>
