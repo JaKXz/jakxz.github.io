@@ -1,5 +1,6 @@
 @use "sass:meta";
 @use "./colours";
+@use "./theme";
 @use "./fonts";
 @use "./typography";
 @use "./layout";
@@ -11,15 +12,19 @@
 @use "./syntax";
 
 body {
+  --theme-grid-line: var(--grid-line);
+  --theme-grid-dot: var(--grid-dot);
+
   min-width: 20rem;
   margin: 0;
   color: var(--ink);
+  --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   font-family: var(--primaryFont);
   background-color: var(--canvas);
   background-image:
-    radial-gradient(circle at 1px 1px, var(--grid-dot) 0 1px, transparent 1.5px),
-    linear-gradient(var(--grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    radial-gradient(circle at 1px 1px, var(--theme-grid-dot) 0 1px, transparent 1.5px),
+    linear-gradient(var(--theme-grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--theme-grid-line) 1px, transparent 1px);
   background-size: 2rem 2rem;
 
   -moz-osx-font-smoothing: grayscale;
@@ -34,18 +39,6 @@ body {
 :focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 3px;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  body,
-  header,
-  footer {
-    transition:
-      color 400ms ease-out,
-      background-color 400ms ease-out,
-      border-color 400ms ease-out,
-      box-shadow 400ms ease-out;
-  }
 }
 
 @include meta.load-css("./print");

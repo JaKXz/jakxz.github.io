@@ -3,11 +3,13 @@
   .tok.comment,
   .tok.doctype {
     color: var(--code-comment);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   }
 
   .tok.keyword,
   .tok.tag_name {
     color: var(--code-keyword);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   }
 
   .tok.string,
@@ -16,17 +18,20 @@
   .tok.regex,
   .tok.char {
     color: var(--code-string);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   }
 
   .tok.number,
   .tok.boolean,
   .tok.constant {
     color: var(--code-number);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   }
 
   .tok.function,
   .tok.builtin {
     color: var(--code-function);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   }
 
   .tok.type,
@@ -36,12 +41,14 @@
   .tok.selector_id,
   .tok.selector_pseudo {
     color: var(--code-type);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   }
 
   .tok.property,
   .tok.css_variable,
   .tok.attr_name {
     color: var(--code-property);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   }
 
   .highlight,
@@ -90,6 +97,7 @@ pre.twinkleplop {
     border-inline-start: 3px solid var(--focus);
     background: var(--sheet-muted);
     color: var(--ink);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     white-space: normal;
     overflow-wrap: anywhere;
     font-family: var(--primaryFont);
@@ -106,6 +114,7 @@ pre.twinkleplop {
     min-width: 3ch;
     margin-right: 1.5ch;
     color: var(--code-comment);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     text-align: right;
     user-select: none;
     -webkit-user-select: none;
@@ -114,9 +123,11 @@ pre.twinkleplop {
   &.has-focus .l:not(.focus) {
     // Reduce emphasis without making the remaining code illegible.
     color: var(--code-comment);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
 
     .tok {
       color: inherit;
+      --theme-color-duration: 0s;
     }
   }
 
@@ -130,16 +141,19 @@ pre.twinkleplop {
 
   .l.diff-add::before {
     color: var(--code-string);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     content: "+";
   }
 
   .l.diff-del::before {
     color: var(--code-keyword);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     content: "−";
   }
 
   .l.diff-mod::before {
     color: var(--code-function);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     content: "~";
   }
 
@@ -149,6 +163,7 @@ pre.twinkleplop {
     padding-block: 0.5lh;
     border-block: 1px dashed var(--border);
     color: var(--muted-ink);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     user-select: none;
     -webkit-user-select: none;
   }

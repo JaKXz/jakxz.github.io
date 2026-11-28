@@ -109,6 +109,7 @@
     border: 0;
     background: transparent;
     color: var(--ink);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     font: inherit;
     cursor: pointer;
   }

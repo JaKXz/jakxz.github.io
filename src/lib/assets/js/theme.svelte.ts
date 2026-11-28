@@ -1,4 +1,5 @@
 export const THEME_STORAGE_KEY = "theme";
+export const THEME_TRANSITION_DURATION = 400;
 
 export type Theme = "light" | "dark";
 export interface ThemeRoot {
@@ -6,7 +7,44 @@ export interface ThemeRoot {
   style: { colorScheme?: string };
 }
 
-export let theme = $state({ current: resolveTheme(getStoredTheme()) });
+interface ThemeTransitionRoot extends ThemeRoot {
+  style: Pick<CSSStyleDeclaration, "colorScheme" | "setProperty" | "removeProperty">;
+  getAnimations: Element["getAnimations"];
+}
+
+export let theme = $state({ current: resolveTheme(getStoredTheme()), transitionDuration: 0 });
+
+let finishTransitionSetup: (() => void) | undefined;
+
+/** Arm appearance transitions for one style change, then restore interaction timings. */
+export function transitionTheme(
+  nextTheme: Theme,
+  root: ThemeTransitionRoot = document.documentElement,
+  reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+) {
+  if (root.dataset.theme === nextTheme) return;
+
+  finishTransitionSetup?.();
+  theme.transitionDuration = reducedMotion ? 0 : THEME_TRANSITION_DURATION;
+  root.style.setProperty("--theme-transition-duration", `${theme.transitionDuration}ms`);
+  applyTheme(nextTheme, root);
+
+  let frame = requestAnimationFrame(() => {
+    // Resolve the new styles after Svelte has updated the photo and toggle icon.
+    // Running transitions retain their timing when the duration variable is removed.
+    root.getAnimations({ subtree: true });
+    frame = requestAnimationFrame(finish);
+  });
+
+  function finish() {
+    cancelAnimationFrame(frame);
+    root.style.removeProperty("--theme-transition-duration");
+    theme.transitionDuration = 0;
+    finishTransitionSetup = undefined;
+  }
+
+  finishTransitionSetup = finish;
+}
 
 export function resolveTheme(storedTheme: string | null | undefined, prefersDark = false): Theme {
   if (storedTheme === "light" || storedTheme === "dark") {
@@ -16,17 +54,17 @@ export function resolveTheme(storedTheme: string | null | undefined, prefersDark
   return prefersDark ? "dark" : "light";
 }
 
-export function getStoredTheme(storage: Pick<Storage, "getItem"> = localStorage) {
+export function getStoredTheme(storage?: Pick<Storage, "getItem">) {
   try {
-    return storage.getItem(THEME_STORAGE_KEY);
+    return (storage ?? localStorage).getItem(THEME_STORAGE_KEY);
   } catch {
     return null;
   }
 }
 
-export function saveTheme(theme: Theme, storage: Pick<Storage, "setItem"> = localStorage) {
+export function saveTheme(theme: Theme, storage?: Pick<Storage, "setItem">) {
   try {
-    storage.setItem(THEME_STORAGE_KEY, theme);
+    (storage ?? localStorage).setItem(THEME_STORAGE_KEY, theme);
   } catch {
     // The active theme still applies when storage is unavailable.
   }

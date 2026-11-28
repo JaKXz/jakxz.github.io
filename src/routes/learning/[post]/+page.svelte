@@ -90,7 +90,7 @@
         {/if}
         {#key meta.coverImage}
           <img
-            class="relative block h-auto w-full border border-[var(--border)] transition-opacity duration-300 motion-reduce:transition-none"
+            class="relative block h-auto w-full border border-[var(--border)] [--interaction-transitions:opacity_300ms_cubic-bezier(0.4,0,0.2,1)] motion-reduce:transition-none"
             src={meta.coverImage}
             alt={meta.imageAlt || ""}
             style="aspect-ratio: {meta.coverWidth} / {meta.coverHeight};"

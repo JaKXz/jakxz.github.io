@@ -1,0 +1,49 @@
+// Each element owns its transition list so local interaction timings compose with
+// the brief duration override applied by transitionTheme.
+:where(body, body *, body::before, body::after, body *::before, body *::after, body *::marker) {
+  --theme-interaction-duration: 0s;
+  // Inherited colours must follow the parent's animation without starting another.
+  --theme-color-duration: 0s;
+  --interaction-transitions: opacity 0s;
+
+  transition:
+    color var(--theme-color-duration) ease-out,
+    background-color var(--theme-transition-duration, var(--theme-interaction-duration)) ease-out,
+    border-color var(--theme-transition-duration, var(--theme-interaction-duration)) ease-out,
+    box-shadow var(--theme-transition-duration, var(--theme-interaction-duration)) ease-out,
+    outline-color var(--theme-transition-duration, var(--theme-interaction-duration)) ease-out,
+    text-decoration-color var(--theme-transition-duration, var(--theme-interaction-duration))
+      ease-out,
+    text-shadow var(--theme-transition-duration, var(--theme-interaction-duration)) ease-out,
+    filter var(--theme-transition-duration, 0s) ease-out,
+    fill var(--theme-transition-duration, 0s) ease-out,
+    stroke var(--theme-transition-duration, 0s) ease-out,
+    --theme-grid-line var(--theme-transition-duration, 0s) ease-out,
+    --theme-grid-dot var(--theme-transition-duration, 0s) ease-out,
+    --theme-sweep-accent var(--theme-transition-duration, 0s) ease-out,
+    var(--interaction-transitions);
+}
+
+// Hidden-until-found panels can otherwise retain unstarted transitions in Firefox.
+:where([hidden], [hidden] *) {
+  transition: none;
+}
+
+// Animate the inputs to gradients; background images themselves are discrete.
+@property --theme-grid-line {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: transparent;
+}
+
+@property --theme-grid-dot {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: transparent;
+}
+
+@property --theme-sweep-accent {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: transparent;
+}

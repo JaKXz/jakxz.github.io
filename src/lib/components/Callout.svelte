@@ -16,6 +16,7 @@
   .callout {
     padding: 1.5rem;
     color: var(--ink);
+    --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
     background: var(--sheet-muted);
     border: 1px solid var(--border);
     border-left: 0.3rem solid var(--accent);

@@ -15,12 +15,11 @@ footer svg {
   z-index: 50;
   padding: 0.65rem 0.9rem;
   color: var(--sheet);
+  --theme-color-duration: var(--theme-transition-duration, var(--theme-interaction-duration));
   background: var(--ink);
   opacity: 0;
   transform: translate(-50%, -200%);
-  transition:
-    transform 120ms ease-out,
-    opacity 120ms ease-out;
+  --interaction-transitions: transform 120ms ease-out, opacity 120ms ease-out;
 
   &:focus {
     opacity: 1;

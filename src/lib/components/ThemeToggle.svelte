@@ -7,11 +7,12 @@
     getStoredTheme,
     resolveTheme,
     saveTheme,
+    transitionTheme,
+    theme as themeState,
     type Theme,
   } from "#assets/js/theme.svelte.ts";
 
   let theme = $state<Theme>("light");
-  let transitionDuration = $state(0);
   let followsSystem = true;
 
   let nextTheme = $derived<Theme>(theme === "dark" ? "light" : "dark");
@@ -26,12 +27,11 @@
       colorScheme.matches,
     );
     applyTheme(theme);
-    transitionDuration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 140;
 
     const followSystemTheme = (event: MediaQueryListEvent) => {
       if (followsSystem) {
         theme = resolveTheme(null, event.matches);
-        applyTheme(theme);
+        transitionTheme(theme);
       }
     };
 
@@ -43,7 +43,7 @@
   function toggleTheme() {
     theme = nextTheme;
     followsSystem = false;
-    applyTheme(theme);
+    transitionTheme(theme);
     saveTheme(theme);
   }
 </script>
@@ -56,29 +56,28 @@
   aria-pressed={theme === "dark"}
   onclick={toggleTheme}
 >
-  {#key theme}
-    {#if theme === "dark"}
-      <span
-        class="i-radix-icons-sun h-4 w-4"
-        aria-hidden="true"
-        transition:fade={{ duration: transitionDuration }}
-      ></span>
-    {:else}
-      <span
-        class="i-radix-icons-moon h-4 w-4"
-        aria-hidden="true"
-        transition:fade={{ duration: transitionDuration }}
-      ></span>
-    {/if}
-  {/key}
+  {#if theme === "dark"}
+    <span
+      class="i-radix-icons-sun h-4 w-4"
+      aria-hidden="true"
+      transition:fade={{ duration: themeState.transitionDuration }}
+    ></span>
+  {:else}
+    <span
+      class="i-radix-icons-moon h-4 w-4"
+      aria-hidden="true"
+      transition:fade={{ duration: themeState.transitionDuration }}
+    ></span>
+  {/if}
 </button>
 
 <style>
   .theme-toggle {
-    transition:
-      color 150ms ease-out,
-      border-color 150ms ease-out,
-      background 150ms ease-out;
+    --theme-interaction-duration: 150ms;
+  }
+
+  .theme-toggle span {
+    grid-area: 1 / 1;
   }
 
   @media (prefers-reduced-motion: reduce) {
