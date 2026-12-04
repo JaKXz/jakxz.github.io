@@ -36,7 +36,7 @@
     "@vitejs/devtools": "^0.8.3",
     "clsx": "^2.1.1",
     "gh-pages": "6.3.0",
-    "mdsvex": "1.1.0",
+    "mdsvex": "1.2.0",
     "sass": "1.108.2",
     "svelte": "5.59.2",
     "svelte-check": "^4.7.5",
