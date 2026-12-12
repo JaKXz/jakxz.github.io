@@ -202,22 +202,22 @@ importers:
         version: 1.2.6
       '@mdsvex/plugin-anchors':
         specifier: 0.1.1
-        version: 0.1.1(mdsvex@1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))
+        version: 0.1.1(mdsvex@1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))
       '@mdsvex/plugin-external-links':
         specifier: 0.1.1
-        version: 0.1.1(mdsvex@1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))
+        version: 0.1.1(mdsvex@1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))
       '@sveltejs/adapter-static':
         specifier: ^4.0.1
-        version: 4.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3))
+        version: 4.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3))
       '@sveltejs/kit':
         specifier: ^3.4.0
-        version: 3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3)
+        version: 3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3)
       '@sveltejs/vite-devtools-svelte':
         specifier: ^0.11.1
-        version: 0.11.1(@devframes/agentic@1.4.0)(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)(svelte@5.59.2)
+        version: 0.11.1(@devframes/agentic@1.4.0)(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)(svelte@5.59.2)
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.1.2
-        version: 7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)
+        version: 7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.12
@@ -238,10 +238,10 @@ importers:
         version: 6.3.0
       mdsvex:
         specifier: 1.2.0
-        version: 1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)
+        version: 1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)
       sass:
-        specifier: 1.108.2
-        version: 1.108.2
+        specifier: 1.109.0
+        version: 1.109.0
       svelte:
         specifier: 5.59.2
         version: 5.59.2
@@ -250,7 +250,7 @@ importers:
         version: 4.7.8(picomatch@4.0.7)(svelte@5.59.2)(typescript@6.0.3)
       svelte-preprocess:
         specifier: 6.0.5
-        version: 6.0.5(postcss@8.5.33)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3)
+        version: 6.0.5(postcss@8.5.33)(sass@1.109.0)(svelte@5.59.2)(typescript@6.0.3)
       tailwind-merge:
         specifier: ^3.7.1
         version: 3.7.3
@@ -259,16 +259,16 @@ importers:
         version: 6.0.3
       unocss:
         specifier: 66.14.0
-        version: 66.14.0(@oxc-project/types@0.161.0)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)
+        version: 66.14.0(@oxc-project/types@0.161.0)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)
       vite:
         specifier: 'catalog:'
-        version: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+        version: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
       vite-plugin-devtools-json:
         specifier: 1.1.2
-        version: 1.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
+        version: 1.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
       vite-plus:
         specifier: 'catalog:'
-        version: 1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3)
+        version: 1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.109.0)(svelte@5.59.2)(typescript@6.0.3)
 
 packages:
 
@@ -2101,8 +2101,8 @@ packages:
     resolution: {integrity: sha512-xal3CZX1Xlo/k4ApwCFrHVACi9fBqJ7V+mwhBsuf/1IOKbBy098Fex+Wa/5QMubw09pSZ/u8EY8PWgevJsXp1A==}
     engines: {node: '>=6'}
 
-  sass@1.108.2:
-    resolution: {integrity: sha512-kugK8djotnG9HQRPTOf36asKYlxg8rWWsNLYHOgWDIVOiZQqlRfKBgF4XXM6kfw146kIDMvm57B4GIkvDSyTzA==}
+  sass@1.109.0:
+    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -2457,30 +2457,30 @@ snapshots:
     optionalDependencies:
       '@devframes/hub': 1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0)
 
-  '@devframes/plugin-inspect@1.4.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)':
+  '@devframes/plugin-inspect@1.4.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)':
     dependencies:
       cac: 7.1.1
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
     optionalDependencies:
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
 
-  '@devframes/plugin-messages@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)':
+  '@devframes/plugin-messages@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)':
     dependencies:
       '@devframes/hub': 1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0)
       '@devframes/service-open': 1.4.0(devframe@1.4.0)
       cac: 7.1.1
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
     optionalDependencies:
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
 
-  '@devframes/plugin-terminals@1.4.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)':
+  '@devframes/plugin-terminals@1.4.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)':
     dependencies:
-      '@devframes/vite': 1.4.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)
+      '@devframes/vite': 1.4.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)
       cac: 7.1.1
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
       zigpty: 0.2.1
     optionalDependencies:
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
     transitivePeerDependencies:
       - '@devframes/hub'
       - '@devframes/hub-ui'
@@ -2490,14 +2490,14 @@ snapshots:
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
       pathe: 2.0.3
 
-  '@devframes/vite@1.4.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)':
+  '@devframes/vite@1.4.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)':
     dependencies:
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
       pathe: 2.0.3
     optionalDependencies:
       '@devframes/hub': 1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0)
       '@devframes/hub-ui': 1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0)
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
 
   '@iconify-json/radix-icons@1.2.6':
     dependencies:
@@ -2536,13 +2536,13 @@ snapshots:
 
   '@mdsvex/parse@1.2.0': {}
 
-  '@mdsvex/plugin-anchors@0.1.1(mdsvex@1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))':
+  '@mdsvex/plugin-anchors@0.1.1(mdsvex@1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))':
     dependencies:
-      mdsvex: 1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)
+      mdsvex: 1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)
 
-  '@mdsvex/plugin-external-links@0.1.1(mdsvex@1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))':
+  '@mdsvex/plugin-external-links@0.1.1(mdsvex@1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))':
     dependencies:
-      mdsvex: 1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)
+      mdsvex: 1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)
 
   '@mdsvex/render@1.2.0(svelte@5.59.2)':
     dependencies:
@@ -2831,16 +2831,16 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/adapter-static@4.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3))':
+  '@sveltejs/adapter-static@4.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3))':
     dependencies:
-      '@sveltejs/kit': 3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3)
+      '@sveltejs/kit': 3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3)
 
-  '@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3)':
+  '@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rolldown/pluginutils': 1.1.1
       '@standard-schema/spec': 1.1.0
-      '@sveltejs/vite-plugin-svelte': 7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)
+      '@sveltejs/vite-plugin-svelte': 7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)
       cookie: 2.0.2
       devalue: 5.9.4
       esm-env: 1.2.2
@@ -2848,31 +2848,31 @@ snapshots:
       mrmime: 2.0.1
       sirv: 3.0.2
       svelte: 5.59.2
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
     optionalDependencies:
       typescript: 6.0.3
 
   '@sveltejs/load-config@0.2.3': {}
 
-  '@sveltejs/vite-devtools-svelte@0.11.1(@devframes/agentic@1.4.0)(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)(svelte@5.59.2)':
+  '@sveltejs/vite-devtools-svelte@0.11.1(@devframes/agentic@1.4.0)(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)(svelte@5.59.2)':
     dependencies:
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
       svelte: 5.59.2
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
     optionalDependencies:
-      '@sveltejs/kit': 3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3)
+      '@sveltejs/kit': 3.4.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)(typescript@6.0.3)
     transitivePeerDependencies:
       - '@devframes/agentic'
       - cac
       - ocache
       - srvx
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)':
+  '@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2)':
     dependencies:
       obug: 3.0.0
       svelte: 5.59.2
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
-      vitefu: 1.1.4(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vitefu: 1.1.4(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
 
   '@testing-library/dom@10.4.2':
     dependencies:
@@ -3098,7 +3098,7 @@ snapshots:
 
   '@unocss/extractor-svelte@66.14.0': {}
 
-  '@unocss/inspector@66.14.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)':
+  '@unocss/inspector@66.14.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)':
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@unocss/autocomplete': 66.14.0
@@ -3111,7 +3111,7 @@ snapshots:
       tinyglobby: 0.2.17
       unplugin-utils: 0.3.2
     optionalDependencies:
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
     transitivePeerDependencies:
       - '@devframes/agentic'
       - cac
@@ -3212,32 +3212,32 @@ snapshots:
     dependencies:
       '@unocss/core': 66.14.0
 
-  '@unocss/vite@66.14.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)':
+  '@unocss/vite@66.14.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)':
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@unocss/config': 66.14.0
       '@unocss/core': 66.14.0
-      '@unocss/inspector': 66.14.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)
+      '@unocss/inspector': 66.14.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)
       chokidar: 5.0.0
       magic-string: 1.4.5
       pathe: 2.0.3
       tinyglobby: 0.2.17
       unplugin-utils: 0.3.2
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
     transitivePeerDependencies:
       - '@devframes/agentic'
       - cac
       - ocache
       - srvx
 
-  '@vitejs/devtools-kit@0.9.1(@devframes/agentic@1.4.0)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)':
+  '@vitejs/devtools-kit@0.9.1(@devframes/agentic@1.4.0)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)':
     dependencies:
       '@devframes/hub': 1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0)
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
       local-pkg: 2.0.0
       nostics: 1.4.0
       package-manager-detector: 1.10.0
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
     transitivePeerDependencies:
       - '@devframes/agentic'
       - cac
@@ -3252,10 +3252,10 @@ snapshots:
       '@devframes/hub-ui': 1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0)
       '@devframes/json-render': 1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0)
       '@devframes/json-render-ui': 1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0)
-      '@devframes/plugin-inspect': 1.4.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)
-      '@devframes/plugin-messages': 1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)
-      '@devframes/plugin-terminals': 1.4.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)
-      '@vitejs/devtools-kit': 0.9.1(@devframes/agentic@1.4.0)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)
+      '@devframes/plugin-inspect': 1.4.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)
+      '@devframes/plugin-messages': 1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)
+      '@devframes/plugin-terminals': 1.4.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(devframe@1.4.0)
+      '@vitejs/devtools-kit': 0.9.1(@devframes/agentic@1.4.0)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)
       cac: 7.1.1
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
       h3: 2.0.8(crossws@0.4.17(srvx@1.0.8))
@@ -3263,7 +3263,7 @@ snapshots:
       nostics: 1.4.0
       obug: 3.0.0
       pathe: 2.0.3
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
     transitivePeerDependencies:
       - '@devframes/plugin-inspect--assets'
       - '@devframes/plugin-messages--assets'
@@ -3272,29 +3272,29 @@ snapshots:
       - ocache
       - srvx
 
-  '@vitest/browser-preview@5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)':
+  '@vitest/browser-preview@5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)':
     dependencies:
       '@testing-library/dom': 10.4.2
       '@testing-library/user-event': 14.6.13(@testing-library/dom@10.4.2)
-      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)
-      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
+      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
     transitivePeerDependencies:
       - bufferutil
       - msw
       - utf-8-validate
       - vite
 
-  '@vitest/browser@5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)':
+  '@vitest/browser@5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)':
     dependencies:
       '@blazediff/core': 1.10.0
-      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
       '@vitest/ui': 5.1.2(vitest@5.1.2)
       '@vitest/utils': 5.1.2
       magic-string: 1.4.5
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
       ws: 8.23.0
     transitivePeerDependencies:
       - bufferutil
@@ -3302,14 +3302,14 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/mocker@5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))':
+  '@vitest/mocker@5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
 
   '@vitest/pretty-format@5.1.2':
     dependencies:
@@ -3332,7 +3332,7 @@ snapshots:
       pathe: 2.0.3
       sirv: 3.0.2
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
 
   '@vitest/utils@5.1.2':
     dependencies:
@@ -3340,7 +3340,7 @@ snapshots:
       convert-source-map: 2.0.0
       tinyrainbow: 3.2.0
 
-  '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)':
+  '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)':
     dependencies:
       '@oxc-project/runtime': 0.161.0
       '@oxc-project/types': 0.161.0
@@ -3361,7 +3361,7 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       napi-windows-process-start-time: 0.1.0
-      sass: 1.108.2
+      sass: 1.109.0
       tsrs: 7.1.0-beta.tsrs7
       typescript: 6.0.3
     transitivePeerDependencies:
@@ -3744,7 +3744,7 @@ snapshots:
 
   mdn-data@2.27.1: {}
 
-  mdsvex@1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2):
+  mdsvex@1.2.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(svelte@5.59.2):
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@mdsvex/parse': 1.2.0
@@ -3782,7 +3782,7 @@ snapshots:
       temml: 0.14.0
     optionalDependencies:
       svelte: 5.59.2
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
 
   merge2@1.4.1: {}
 
@@ -3851,7 +3851,7 @@ snapshots:
       '@oxc-project/types': 0.161.0
       oxc-parser: 0.153.0
 
-  oxfmt@0.81.0(svelte@5.59.2)(vite-plus@1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3)):
+  oxfmt@0.81.0(svelte@5.59.2)(vite-plus@1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.109.0)(svelte@5.59.2)(typescript@6.0.3)):
     dependencies:
       tinypool: 2.2.0
     optionalDependencies:
@@ -3875,9 +3875,9 @@ snapshots:
       '@oxfmt/binding-win32-ia32-msvc': 0.81.0
       '@oxfmt/binding-win32-x64-msvc': 0.81.0
       svelte: 5.59.2
-      vite-plus: 1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3)
+      vite-plus: 1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.109.0)(svelte@5.59.2)(typescript@6.0.3)
 
-  oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3)):
+  oxlint@1.96.0(vite-plus@1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.109.0)(svelte@5.59.2)(typescript@6.0.3)):
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.96.0
       '@oxlint/binding-android-arm64': 1.96.0
@@ -3898,7 +3898,7 @@ snapshots:
       '@oxlint/binding-win32-arm64-msvc': 1.96.0
       '@oxlint/binding-win32-ia32-msvc': 1.96.0
       '@oxlint/binding-win32-x64-msvc': 1.96.0
-      vite-plus: 1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3)
+      vite-plus: 1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.109.0)(svelte@5.59.2)(typescript@6.0.3)
 
   p-limit@2.3.0:
     dependencies:
@@ -3982,7 +3982,7 @@ snapshots:
     dependencies:
       mri: 1.2.0
 
-  sass@1.108.2:
+  sass@1.109.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.2.1
@@ -4029,12 +4029,12 @@ snapshots:
     transitivePeerDependencies:
       - picomatch
 
-  svelte-preprocess@6.0.5(postcss@8.5.33)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3):
+  svelte-preprocess@6.0.5(postcss@8.5.33)(sass@1.109.0)(svelte@5.59.2)(typescript@6.0.3):
     dependencies:
       svelte: 5.59.2
     optionalDependencies:
       postcss: 8.5.33
-      sass: 1.108.2
+      sass: 1.109.0
       typescript: 6.0.3
 
   svelte@5.59.2:
@@ -4116,7 +4116,7 @@ snapshots:
 
   universalify@2.0.1: {}
 
-  unocss@66.14.0(@oxc-project/types@0.161.0)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8):
+  unocss@66.14.0(@oxc-project/types@0.161.0)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8):
     dependencies:
       '@unocss/cli': 66.14.0
       '@unocss/core': 66.14.0
@@ -4135,7 +4135,7 @@ snapshots:
       '@unocss/transformer-compile-class': 66.14.0
       '@unocss/transformer-directives': 66.14.0
       '@unocss/transformer-variant-group': 66.14.0
-      '@unocss/vite': 66.14.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)
+      '@unocss/vite': 66.14.0(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(cac@7.1.1)(srvx@1.0.8)
     transitivePeerDependencies:
       - '@devframes/agentic'
       - '@oxc-project/types'
@@ -4153,28 +4153,28 @@ snapshots:
 
   uuid@14.0.3: {}
 
-  vite-plugin-devtools-json@1.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)):
+  vite-plugin-devtools-json@1.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)):
     dependencies:
       uuid: 14.0.3
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
 
-  vite-plus@1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3):
+  vite-plus@1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.109.0)(svelte@5.59.2)(typescript@6.0.3):
     dependencies:
       '@oxc-project/runtime': 0.161.0
       '@oxc-project/types': 0.161.0
       '@oxlint/plugins': 1.96.0
-      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)
-      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)
-      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
+      '@vitest/browser': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)
+      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
       '@vitest/pretty-format': 5.1.2
       '@vitest/snapshot': 5.1.2
       '@vitest/spy': 5.1.2
       '@vitest/utils': 5.1.2
-      oxfmt: 0.81.0(svelte@5.59.2)(vite-plus@1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3))
-      oxlint: 1.96.0(vite-plus@1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.108.2)(svelte@5.59.2)(typescript@6.0.3))
+      oxfmt: 0.81.0(svelte@5.59.2)(vite-plus@1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.109.0)(svelte@5.59.2)(typescript@6.0.3))
+      oxlint: 1.96.0(vite-plus@1.9.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1(@voidzero-dev/vite-plus-core@8.4.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8))(@vitest/ui@5.1.2)(jiti@2.7.0)(sass@1.109.0)(svelte@5.59.2)(typescript@6.0.3))
       tsrs: 7.1.0-beta.tsrs7
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
-      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
     optionalDependencies:
       '@voidzero-dev/vite-plus-darwin-arm64': 1.9.0
       '@voidzero-dev/vite-plus-darwin-x64': 1.9.0
@@ -4220,14 +4220,14 @@ snapshots:
       - vue-tsc
       - yaml
 
-  vitefu@1.1.4(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)):
+  vitefu@1.1.4(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)):
     optionalDependencies:
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
 
-  vitest@5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)):
+  vitest@5.1.2(@types/node@26.6.12)(@vitest/browser-preview@5.1.2)(@vitest/ui@5.1.2)(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
+      '@vitest/mocker': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -4238,11 +4238,11 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
-      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
+      vite: '@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3)'
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.12
-      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.108.2)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)
+      '@vitest/browser-preview': 5.1.2(@voidzero-dev/vite-plus-core@8.4.0(@types/node@26.6.12)(@vitejs/devtools@0.9.1)(jiti@2.7.0)(sass@1.109.0)(tsrs@7.1.0-beta.tsrs7)(typescript@6.0.3))(vitest@5.1.2)
       '@vitest/ui': 5.1.2(vitest@5.1.2)
     transitivePeerDependencies:
       - msw
