@@ -104,12 +104,12 @@
           rel="nofollow noopener noreferrer"
           href="https://bsky.app/profile/jasonkurian.dev"
         >
-          Bluesky</a
-        >
+          Bluesky
+        </a>
         or
         <a target="_blank" rel="nofollow noopener noreferrer" href="https://github.com/jakxz">
-          GitHub</a
-        >.
+          GitHub
+        </a>.
       </p>
     </div>
   </section>
@@ -143,8 +143,10 @@
               <li class="m-0">
                 <a
                   class="relative z-1 inline-block border border-[var(--border)] bg-[var(--sheet)] px-2 py-1 font-mono text-xs no-underline hover:border-[var(--accent)]"
-                  href={`/learning/category/${category}`}>#{category}</a
+                  href={`/learning/category/${category}`}
                 >
+                  #{category}
+                </a>
               </li>
             {/each}
           </ul>

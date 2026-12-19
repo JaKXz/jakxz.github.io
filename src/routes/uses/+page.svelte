@@ -304,8 +304,9 @@
           x={elevation.x}
           y={elevation.y}
           transform={`rotate(${elevation.angle} ${elevation.x} ${elevation.y})`}
-          >{elevation.label}</text
         >
+          {elevation.label}
+        </text>
       {/each}
     </g>
   </svg>

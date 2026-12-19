@@ -65,14 +65,15 @@
       {#if !path.startsWith("/learning/category/")}
         <p class="m-0">
           See a typo?
-          <em
-            ><a
+          <em>
+            <a
               target="_blank"
               rel="nofollow noopener noreferrer"
               href={`https://github.com/jakxz/jakxz.github.io/edit/develop${getEditPath()}`}
-              >Please open a PR here.</a
-            ></em
-          >
+            >
+              Please open a PR here.
+            </a>
+          </em>
           Thank you!
         </p>
       {/if}

@@ -65,8 +65,10 @@
           {...active === index ? { focusgroupstart: true } : {}}
           onfocus={() => select(index)}
           onclick={() => select(index)}
-          onkeydown={(event) => navigate(event, index)}>{item.title}</button
+          onkeydown={(event) => navigate(event, index)}
         >
+          {item.title}
+        </button>
       {/each}
     </div>
   {/if}

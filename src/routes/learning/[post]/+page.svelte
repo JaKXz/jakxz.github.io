@@ -107,15 +107,17 @@
             target="_blank"
             rel="noopener noreferrer nofollow"
             href={`${meta.coverCaption.authorUrl}?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText`}
-            >{meta.coverCaption.author}</a
           >
+            {meta.coverCaption.author}
+          </a>
           on
           <a
             target="_blank"
             rel="noopener noreferrer nofollow"
             href="https://unsplash.com/?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
-            >Unsplash</a
           >
+            Unsplash
+          </a>
         </figcaption>
       {:else if meta.imageAlt}
         <figcaption>{meta.imageAlt}</figcaption>

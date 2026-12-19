@@ -126,14 +126,18 @@
       <NavigationControl
         class="px-3 py-2"
         aria-disabled={active === 0}
-        onclick={() => select(active - 1)}>Previous</NavigationControl
+        onclick={() => select(active - 1)}
       >
+        Previous
+      </NavigationControl>
       <span role="status" class="flex-1 text-center">{active + 1} of {steps.length}</span>
       <NavigationControl
         class="px-3 py-2"
         aria-disabled={active === steps.length - 1}
-        onclick={() => select(active + 1)}>Next</NavigationControl
+        onclick={() => select(active + 1)}
       >
+        Next
+      </NavigationControl>
     </div>
   {/if}
   <div class="steps" class:enhanced={ready} class:scrolling>
