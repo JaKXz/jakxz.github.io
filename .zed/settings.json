@@ -17,7 +17,7 @@
       "initialization_options": {
         "settings": {
           "run": "onType",
-          "typeAware": true,
+          "typeAware": false,
           "unusedDisableDirectives": "deny"
         }
       }
