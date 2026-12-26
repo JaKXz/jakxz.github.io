@@ -3,7 +3,6 @@ import { external_links } from "@mdsvex/plugin-external-links";
 import { mdsvex } from "mdsvex";
 import adapter from "@sveltejs/adapter-static";
 import { sveltekit } from "@sveltejs/kit/vite";
-import { scss } from "svelte-preprocess";
 import { svelteDevtools } from "@sveltejs/vite-devtools-svelte";
 import extractorSvelte from "@unocss/extractor-svelte";
 import unocss from "unocss/vite";
@@ -17,6 +16,13 @@ import { calloutMarkup, codeHighlightOptions } from "#assets/js/markdown/callout
 export default defineConfig(() => ({
   css: {
     devSourcemap: true,
+    preprocessorOptions: {
+      scss: {
+        // Ensures Sass variables are always available inside component <style lang="scss"> blocks as vars.$variableDefinedInFile
+        prependData: `@use 'src/lib/assets/scss/vars';`,
+        silenceDeprecations: ["import", "mixed-decls", "global-builtin"],
+      },
+    },
   },
   devtools: { apply: "serve" },
   fmt: {
@@ -48,13 +54,6 @@ export default defineConfig(() => ({
     sveltekit({
       // Ensures both .svelte and .md files are treated as components (can be imported and used anywhere, or used as pages)
       extensions: [".svelte", ".md"],
-      preprocess: [
-        scss({
-          // Ensures Sass variables are always available inside component <style lang="scss"> blocks as vars.$variableDefinedInFile
-          prependData: `@use 'src/lib/assets/scss/vars';`,
-          silenceDeprecations: ["import", "mixed-decls", "global-builtin"],
-        }),
-      ],
       prerender: {
         entries: [
           "*",
