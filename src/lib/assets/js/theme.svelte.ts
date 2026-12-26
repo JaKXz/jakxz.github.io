@@ -1,3 +1,5 @@
+import { browser } from "$app/env";
+
 export const THEME_STORAGE_KEY = "theme";
 export const THEME_TRANSITION_DURATION = 400;
 
@@ -12,7 +14,13 @@ interface ThemeTransitionRoot extends ThemeRoot {
   getAnimations: Element["getAnimations"];
 }
 
-export let theme = $state({ current: resolveTheme(getStoredTheme()), transitionDuration: 0 });
+export let theme = $state({
+  current: resolveTheme(
+    getStoredTheme(),
+    browser && window.matchMedia("(prefers-color-scheme: dark)").matches,
+  ),
+  transitionDuration: 0,
+});
 
 let finishTransitionSetup: (() => void) | undefined;
 
