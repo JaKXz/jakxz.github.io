@@ -1,0 +1,1 @@
+var e=`Jason Kurian`,t=`jasonkurian.dev`,n=`https://jasonkurian.dev`,r=[{title:`Uses`,route:`/uses`},{title:`Learning`,route:`/learning`},{title:`Coaching`,route:`/coaching`}],i=[[`UX + Web Developer`,`@1Password 🇨🇦`],[`MD + keys`,`@johnmaksymmusic 🇺🇦 🇨🇦`]];export{i as a,t as i,n,e as r,r as t};
