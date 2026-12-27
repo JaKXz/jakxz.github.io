@@ -1,6 +1,5 @@
 allowBuilds:
   "@parcel/watcher": true
-  svelte-preprocess: true
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
   vite-plus: 1.11.1
@@ -17,4 +16,3 @@ permissions:
 skills:
   dirs:
     - .agents/skills
-    - .claude/skills
