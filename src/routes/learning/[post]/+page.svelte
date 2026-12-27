@@ -68,10 +68,12 @@
         <dt class="font-700 text-[var(--ink)]">Published</dt>
         <dd class="m-0"><time datetime={meta.date}>{formatDate(meta.date)}</time></dd>
       </div>
-      {#if meta.updated}<div class="flex gap-2">
+      {#if meta.updated}
+        <div class="flex gap-2">
           <dt class="font-700 text-[var(--ink)]">Updated</dt>
           <dd class="m-0"><time datetime={meta.updated}>{formatDate(meta.updated)}</time></dd>
-        </div>{/if}
+        </div>
+      {/if}
     </dl>
   </div>
 

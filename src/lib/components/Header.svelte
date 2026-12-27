@@ -9,7 +9,7 @@
   class="site-header max-w-60rem xs:mt-8 xs:px-8 rounded-1 relative mx-auto mt-4 flex min-h-20 w-[calc(100%-2rem)] items-center justify-between gap-4 bg-[var(--sheet-muted)] px-5 pt-5 pb-8 text-[var(--ink)]"
   style:z-index={$isMenuOpen ? 40 : 1}
 >
-  <a class="skip-to-content-link" href="#main"> Skip to main content </a>
+  <a class="skip-to-content-link" href="#main">Skip to main content</a>
 
   <a
     href="/"

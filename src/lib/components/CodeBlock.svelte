@@ -78,7 +78,7 @@
         commandfor={id}
         onclick={copyWithoutCommands}
       >
-        Copy<span class="sr-only"> {title || lang || "code"}</span>
+        Copy<span class="sr-only">{title || lang || "code"}</span>
       </button>
     {/if}
   </div>
