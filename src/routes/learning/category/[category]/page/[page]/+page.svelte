@@ -21,12 +21,6 @@
     <h1>{data.category}</h1>
     <p class="m-0 text-[var(--muted-ink)]">Notes {lowerBound}–{upperBound} of {data.totalPosts}</p>
   </div>
-  <Pagination
-    currentPage={data.page}
-    totalPosts={data.totalPosts}
-    path="/learning/category/{data.category}/page"
-  />
-
   <div class="my-8"><PostsList posts={data.posts} /></div>
 
   <Pagination

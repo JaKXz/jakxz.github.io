@@ -21,8 +21,6 @@
     <h1>Notes {lowerBound}–{upperBound}</h1>
     <p class="m-0 text-[var(--muted-ink)]">Page {data.page} of the archive.</p>
   </div>
-  <Pagination currentPage={data.page} totalPosts={data.totalPosts} />
-
   <div class="my-8"><PostsList posts={data.posts} /></div>
 
   <Pagination currentPage={data.page} totalPosts={data.totalPosts} />
